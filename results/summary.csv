@@ -1,0 +1,11 @@
+distance,alignment_length,mean_rf,prop_exact
+JC69,100,0.6,0.7
+JC69,200,0.4,0.9
+JC69,500,0.3,0.95
+JC69,1000,0.0,1.0
+JC69,2000,0.0,1.0
+p-distance,100,3.8,0.15
+p-distance,200,3.6,0.1
+p-distance,500,4.5,0.0
+p-distance,1000,4.3,0.05
+p-distance,2000,4.2,0.0
